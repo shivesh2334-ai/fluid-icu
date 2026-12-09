@@ -1,0 +1,6 @@
+{
+  "name": "IV Fluid Clinical Guide",
+  "description": "An interactive clinical decision support tool for IV fluid selection, based on high-yield medical guidelines. Features a fluid library, decision wizard, and AI consultant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
